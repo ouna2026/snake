@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08131d">
+  <title>Snake 3D</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><img class="brand-mark" src="logo.svg" alt=""><div><h1>SNAKE <b>3D</b></h1><p>ARCADE EDITION</p></div></div>
+      <div class="top-score"><span>MEILLEUR SCORE</span><strong id="best">0</strong></div>
+    </header>
+
+    <section class="game-layout">
+      <aside class="intro">
+        <span class="eyebrow">LE CLASSIQUE, EN RELIEF</span>
+        <h2>Prêt à<br><em>grandir ?</em></h2>
+        <p>Ramasse les orbes, allonge ton serpent et évite les collisions. Jusqu'où iras-tu ?</p>
+        <div class="stats">
+          <div><span>SCORE</span><strong id="score">0</strong></div>
+          <div><span>TAILLE</span><strong id="length">3</strong></div>
+        </div>
+        <button id="startBtn" class="primary">▶ &nbsp; COMMENCER</button>
+        <button id="pauseBtn" class="secondary" disabled>Ⅱ &nbsp; PAUSE</button>
+        <button id="installBtn" class="secondary">⤓ &nbsp; INSTALLER</button>
+        <p id="installHelp" class="install-help" role="status" hidden></p>
+        <p class="hint">Clavier : flèches ou ZQSD<br>Mobile : utilise les commandes ci-dessous</p>
+      </aside>
+
+      <section class="board-wrap">
+        <div class="board-head"><span><i></i> ZONE DE JEU</span><span id="status">EN ATTENTE</span></div>
+        <div class="board-frame">
+          <canvas id="game" width="720" height="720" aria-label="Plateau de jeu Snake 3D"></canvas>
+          <div class="overlay" id="overlay">
+            <div class="overlay-card"><img class="overlay-logo" src="logo.svg" alt=""><h3>À toi de jouer</h3><p>Appuie sur commencer pour lancer la partie.</p></div>
+          </div>
+        </div>
+        <div class="mobile-controls" aria-label="Commandes tactiles">
+          <button data-dir="up" aria-label="Haut">▲</button>
+          <div><button data-dir="left" aria-label="Gauche">◀</button><button data-dir="down" aria-label="Bas">▼</button><button data-dir="right" aria-label="Droite">▶</button></div>
+        </div>
+      </section>
+    </section>
+    <footer>
+      <div class="foot-brand"><img src="logo.svg" alt=""><div><strong>Snake 3D</strong><span>Mange, grandis, bats ton record.</span></div></div>
+      <p><kbd>Espace</kbd> démarrer ou mettre en pause</p>
+      <small>© 2026 Snake 3D</small>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
